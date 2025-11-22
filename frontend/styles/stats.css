@@ -1,0 +1,71 @@
+main{
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+    width: 100%;
+}
+
+.stats-container {
+    display: flex;
+    flex-direction: row;
+    gap:3rem;
+}
+.stats-div{
+    padding:2rem;
+    border: 1px solid #9d3f16;
+    border-radius: 0.8rem;
+    width: 22vw;
+    text-align: center;
+    small{
+        margin-bottom: 2rem;
+    }
+
+    ul{
+        list-style-type: decimal;
+        text-align: center;
+        font-size: 1.2rem;
+    }
+    ul li{
+        font-style: italic;
+        margin-bottom: 1rem;
+        transition: background-color 0.3s ease,box-shadow 0.3s ease;
+        padding: 0.8rem;
+        border-radius: 1rem;
+    }
+    ul li:first-child{
+        background-color: rgba(218, 165, 32, 0.41);
+    }
+    ul li:first-child:hover{
+        background-color: rgba(241, 202, 108, 0.41);
+        box-shadow: 0 4px 10px rgba(241, 202, 108, 0.41);
+    }
+    ul li:nth-child(2){
+        background-color: rgba(192, 192, 192, 0.41);
+    }
+    ul li:nth-child(2):hover{
+        background-color: rgba(213, 213, 213, 0.41);
+        box-shadow: 0 4px 10px rgba(213, 213, 213, 0.41);
+    }
+    ul li:nth-child(3){
+        background-color: rgba(103, 50, 12, 0.41);
+    }
+    ul li:nth-child(3):hover{
+        background-color: rgba(135, 77, 35, 0.41);
+        box-shadow: 0 4px 10px rgba(135, 77, 35, 0.41);
+    }
+}
+
+@media(max-width:900px){
+    .stats-container{
+        flex-direction: column;
+        gap:2rem;
+        margin-bottom: 5rem;
+    }
+
+    .stats-div{
+        width: 70vw;
+    }
+}

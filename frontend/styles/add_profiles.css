@@ -1,0 +1,35 @@
+input,select {
+    padding: 0.5rem;
+    border: 1px solid #9d3f16;
+    border-radius: 0.4rem;
+    font-size: 1rem;
+}
+
+
+input:focus {
+    outline: none;
+}
+.btnSubmit{
+    width: auto;
+}
+
+.profiloBox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.create-profile{
+    border: 1px solid #9d3f16;
+    padding: 2rem;
+    border-radius: 0.8rem;
+    margin-top: 1rem;
+}

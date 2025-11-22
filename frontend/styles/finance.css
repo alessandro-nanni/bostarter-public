@@ -1,0 +1,80 @@
+.btnSubmit{
+    display: inline;
+    padding: 0.8rem;
+    width: 12rem;
+    background: #9d3f16;
+    color: #fff;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-weight: bold;
+    margin-top: 2rem;
+}
+
+.btnSubmit:hover {
+    background: #b94d1d;
+}
+
+input{
+    padding: 0.5rem;
+    border: 1px solid #9d3f16;
+    border-radius: 0.4rem;
+    font-size: 1rem;
+}
+input:focus {
+    outline: none;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    text-align: center;
+
+    .btnSubmit{
+        padding:1.5rem 2rem;
+        font-size: 1.3rem;
+    }
+}
+
+.title{
+    margin-bottom: 3rem;
+}
+
+.rewardList li{
+    border: 1px solid #9d3f16;
+    padding:1.3rem ;
+    border-radius: 1rem;
+    transition: transform 0.3s ease;
+}
+.rewardList li:hover{
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.rewardList li.selected {
+    background-color: #682103;
+    color: #fff;
+}
+
+.fas{
+    margin-right: 0.8rem;
+    color: #9d3f16;
+}
+
+.fa-hand-holding-usd{
+    color: #fff;
+}
+
+
+.reward-disabled {
+    opacity: 0.5;
+    pointer-events: none;
+    cursor: not-allowed;
+}
+.reward-disabled:hover {
+    background: none;
+}

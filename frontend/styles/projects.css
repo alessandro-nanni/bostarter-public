@@ -1,0 +1,130 @@
+.container-projects{
+    padding:2rem;
+    display: flex;
+    flex-direction: row;
+    gap:3rem;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 1px 6px #b94d1d;
+    width: 280px;
+    height: 500px;
+    p{
+        padding-bottom:0.5rem;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        word-break: break-word;
+    }
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-card:hover{
+    transform: translateY(-15px);
+    box-shadow: 0 4px 10px #b94d1d;
+    cursor: pointer;
+}
+
+.wrapper-img {
+    position: relative;
+    width: 280px;
+    height: 280px;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.slideshow {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.slideshow img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.5s ease;
+    border-radius: 6px;
+}
+
+.slideshow img.active {
+    opacity: 1;
+}
+
+.slideshow button.prev,
+.slideshow button.next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0,0,0,0.5);
+    color: #fff;
+    border: none;
+    padding: 0.6rem;
+    cursor: pointer;
+    font-size: 1.2rem;
+    border-radius: 30%;
+    z-index: 10;
+}
+
+.slideshow button.prev { left: 5px; }
+.slideshow button.next { right: 5px; }
+
+.slideshow button.prev:hover,
+.slideshow button.next:hover {
+    background-color: rgba(58, 58, 58, 0.5);
+    font-weight: bold;
+}
+
+
+.btn-finanzia {
+    display: block;
+    width: 100%;
+    padding: 0.8rem;
+    background: #9d3f16;
+    color: #fff;
+    font-size: 1rem;
+    border: none;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-weight: bold;
+}
+
+.btn-finanzia:hover {
+    background: #b94d1d;
+}
+
+.btns-card{
+    display: flex;
+    flex-direction: row;
+    strong{
+        margin-left: 0.8rem;
+    }
+}
+
+.fa-solid{
+    color: #9d3f16;
+    margin-right: 0.8rem;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}

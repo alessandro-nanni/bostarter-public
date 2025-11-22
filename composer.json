@@ -1,0 +1,21 @@
+{
+  "name": "mania/bostarter-db",
+  "autoload": {
+    "psr-4": {
+      "Mania\\BostarterDb\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Manieri03",
+      "email": "mani.alexander03@gmail.com"
+    }
+  ],
+  "require": {
+    "mongodb/mongodb": "^2.1",
+    "vlucas/phpdotenv": "^5.6",
+    "ext-mongodb": "*",
+    "ext-pdo": "*",
+    "ext-json": "*"
+  }
+}
